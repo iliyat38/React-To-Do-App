@@ -1,16 +1,83 @@
-# React + Vite
+---
+# 📝 React To-Do App
+A simple and clean To-Do application built with React and Tailwind CSS.
+This project is my first practice project to improve my front-end development skills.
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+---
 
-Currently, two official plugins are available:
+## 🚀 Tech Stack
+- ⚛️ React (Vite)
+  
+- 🎨 Tailwind CSS
+  
+- 🗂 Organized Folder Structure
+  
+- 📦 Git & GitHub
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+ ## 📂 Project Structure
+ ```
+ src/
+│
+├── assets/        # Images & static files
+├── components/    # Reusable components
+├── pages/         # Page components
+├── styles/        # Global styles
+├── App.jsx
+└── main.jsx
+```
+The project follows a clean and scalable structure to keep components reusable and maintainable.
 
-## React Compiler
+## ✨ Features
+- ➕ Add new tasks
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- ❌ Delete tasks
 
-## Expanding the ESLint configuration
+- ✅ Mark tasks as completed
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- 🎨 Responsive UI with Tailwind
+
+- ⚡ Fast development using Vite
+
+ ## 🛠 Installation & Setup
+  
+  **Clone the repository:**
+  ```
+  git clone https://github.com/iliyat38/React-To-Do-App.git
+  ```
+
+ **Go to project directory:**
+  ```
+  cd React-To-Do-App
+  ```
+
+  **Install dependencies:**
+  ```
+  npm install
+  ```
+
+  **Run development server:**
+  ```
+  npm run dev
+  ```
+
+## 🎯 Goal of This Project
+**This project was created as my first React practice project to:**
+- Improve component structure
+
+- Practice state management
+
+- Learn project organization
+
+- Work with React & Tailwind CSS together
+
+- Use Git & GitHub properly
+
+---
+
+## 👨‍💻 Author
+Iliya
+Front-End Developer in progress 🚀
+
+GitHub: https://github.com/iliyat38
+
+---
